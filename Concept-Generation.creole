@@ -1,0 +1,13 @@
+# **Establishing Functions:**
+
+ |**Si.No**|**User Perspective**|**Designer Perspective**|
+ |1|Take the tickets|Read the tickets|
+ |2|Start the game|Set the timer|
+ |3|Select the difficulty level|Insert the ball|
+ |4|Hit the ball|Count the attempts|
+ |5|Win or lose the game|Blinks the light|
+ |6|If win reward|Display the score|
+ |7|If lose try again/quit|Beef sound when game ends|
+ |8|......................|If win give reward|
+ |9|......................|If lose display thank you|
+ |10|....................|End the game|
