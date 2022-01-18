@@ -10,4 +10,5 @@
  |7|If lose try again/quit|Beep sound when game ends|
  |8|......................|If win give reward|
  |9|......................|If lose display thank you|
- |10|....................|End the game|
+ |10|......................|End the game|
+ 
