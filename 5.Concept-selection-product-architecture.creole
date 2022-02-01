@@ -40,7 +40,36 @@ According to PUGH chart model 2 got highest score.Because it is:
 ![Screenshot (34)](https://user-images.githubusercontent.com/97144473/151997449-37abcc69-6963-4d81-a362-cb04393f14b2.png)
 
 
+# Subsystem list
+|SI.no|Subsystem|
+|1|Game initiating unit|
+|2|Designing unit|
+|3|Game controlling unit|
+|4|Game terminating unit|
 
+#INTERACTION DETAILS OF SUBSYSTEM 
+|Initiating unit|Designing unit|Controlling unit|Terminating unit|
+|Material interaction|×|√|√|
+|Spatial interaction|√|√|×|
+|Data interaction|×|√|×|
+
+
+|Designing unit|Controlling unit|Terminating unit|Initiating unit|
+|Material interaction|×|√|×|
+|Spatial interaction|√|√|√|
+|Data interaction|√|×|×|
+
+
+|Controlling unit|Terminating unit|Initiating unit|Designing unit|
+|Material interaction|×|√|×|
+|Spatial interaction|×|√|√|
+|Data interaction|√|√|√|
+
+
+|Terminating unit|Initiating unit|Designing unit|Controlling unit|
+|Material interaction|√|√|×|
+|Spatial interaction|×|√|×|
+|Data interaction|×|×|√|
 
 
 
