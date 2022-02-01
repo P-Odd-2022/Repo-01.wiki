@@ -7,24 +7,24 @@
 
 #INTERACTION DETAILS OF SUBSYSTEM 
 |Initiating unit|Designing unit|Controlling unit|Terminating unit|
-|Material interaction||√|√|
-|Spatial interaction|√|×|×|
+|Material interaction|×|√|√|
+|Spatial interaction|√|√|×|
 |Data interaction|×|√|×|
 
 
 |Designing unit|Controlling unit|Terminating unit|Initiating unit|
-|Material interaction||||
-|Spatial interaction||||
-|Data interaction||||
+|Material interaction|×|√|×|
+|Spatial interaction|√|√|√|
+|Data interaction|√|×|×|
 
 
 |Controlling unit|Terminating unit|Initiating unit|Designing unit|
-|Material interaction||||
-|Spatial interaction||||
-|Data interaction||||
+|Material interaction|×|√|×|
+|Spatial interaction|×|√|√|
+|Data interaction|√|√|√|
 
 
 |Terminating unit|Initiating unit|Designing unit|Controlling unit|
-|Material interaction||||
-|Spatial interaction||||
-|Data interaction||||
+|Material interaction|√|√|×|
+|Spatial interaction|×|√|×|
+|Data interaction|×|×|√|
